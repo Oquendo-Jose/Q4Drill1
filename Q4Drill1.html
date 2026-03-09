@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4Practice1</title>
+</head>
+<body>
+    <h1>JavaScript Conditional Statements</h1>
+
+    <h2>Check Kwh Classification</h2>
+    <br>
+    <button class="btn btn-info" onclick="checkKwh()">Check Kwh</button>
+
+    <script>
+        function checkKwh() {
+        var kwh = prompt("Please enter your Kwh:");
+         if (isNaN(kwh) || kwh < 0) {
+                alert("Please enter a valid Kwh.")
+            }
+            if(kwh < 100){ 
+                alert("You are a life line user.")
+            }
+            else if(kwh >= 100 && kwh < 200){
+                alert("You are a low Kwh user.")
+            }
+            else if(kwh >= 200 && kwh < 300){
+                alert("You are a medium Kwh user.")
+            }
+            else if(kwh >= 300 && kwh < 500){
+                alert("You are a high Kwh user.")
+            }
+            else if(kwh >= 500){
+                alert("You use too much electricity")
+            }
+        }
+    </script>
+</body>
+</html>
